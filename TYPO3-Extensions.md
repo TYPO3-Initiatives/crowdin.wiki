@@ -3,13 +3,13 @@ This is a list of TYPO3 Extensions which should be on Crowdin - based on the goa
 ## Statistics:
 
 * On Crowdin already: **2**
-* To be done: **27**
+* To be done: **26**
 
 | Extension Name                      	| On Crowdin 	| Not relevant 	| Packagist Count 	|
 |-------------------------------------	|------------	|--------------	|-----------------	|
 | georgringer/news                    	| yes          	|              	| 493130          	|
 | dmitryd/typo3-realurl               	|            	| x            	| 462714          	|
-| fluidtypo3/vhs                      	|            	|              	| 456974          	|
+| fluidtypo3/vhs                      	|            	| x            	| 456974          	|
 | gridelementsteam/gridelements       	|            	|              	| 372712          	|
 | apache-solr-for-typo3/solr          	| starting   	|              	| 270900          	|
 | in2code/powermail                   	|            	|              	| 237165          	|
