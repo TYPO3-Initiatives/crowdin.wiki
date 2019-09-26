@@ -21,7 +21,7 @@ This is a list of TYPO3 Extensions which should be on Crowdin - based on the goa
 | typo3/cms-styleguide                	|            	| x            	| 108257          	|
 | mask/mask                           	|            	|              	| 101931          	|
 | friendsoftypo3/extension-builder    	|            	|              	| 101927          	|
-| yoast-seo-for-typo3/yoast_seo       	| starting    	|              	| 95055           	|
+| yoast-seo-for-typo3/yoast_seo       	| x     	|              	| 95055           	|
 | dmitryd/typo3-dd-googlesitemap      	|            	| x            	| 92257           	|
 | ichhabrecht/content-defender        	|            	|              	| 87830           	|
 | lochmueller/staticfilecache         	|            	|              	| 87120           	|
