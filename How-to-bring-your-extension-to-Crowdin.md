@@ -40,6 +40,15 @@ Now click on the edit button next to the branch name to setup your branch config
 
 Adopt the file name and press **Continue**.
 
+Now you need to define where the language files are located. Typically the following setup will workout file:
 
+- _Source file path_: `/Resources/Private/Language/`
+- _Translated file path_: `/%original_path%/%two_letters_code%.%original_file_name%`
 
+Please check in the right area of the model if all xlf files have been identified. 
 
+**Important to know:** If you have decided to push the translations back to your extension, you will need some further  configuration for the source files, e.g. `/Resources/Private/Language/l.*` to distinguish between source and target files.
+
+Now press the green save button in upper left corner and then the save button in lower right corner.
+
+Now press the last save button and you are done!
