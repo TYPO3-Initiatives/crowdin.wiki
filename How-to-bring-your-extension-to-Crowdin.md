@@ -74,3 +74,7 @@ After a short time you should see something like that
 ![](https://user-images.githubusercontent.com/1905663/65652411-f7ebc380-e011-11e9-9b56-7c920c76040a.png)
 
 Happy translating!
+
+# Import translations from pootle
+
+If your extension has been translated on the translation server already, I will import those translations.
