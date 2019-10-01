@@ -1,5 +1,3 @@
-# Crowdin Workflow
-
 This document descibes how Crodwin is used and which API calls are made when.
 
 ## 1. Export sources
