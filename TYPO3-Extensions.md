@@ -2,8 +2,8 @@ This is a list of TYPO3 Extensions which should be on Crowdin - based on the goa
 
 ## Statistics:
 
-* On Crowdin already: **3**
-* To be done: **26**
+* On Crowdin already: **4**
+* To be done: **25**
 
 | Extension Name                      	| On Crowdin 	| Not relevant 	| Packagist Count 	|
 |-------------------------------------	|------------	|--------------	|-----------------	|
@@ -27,7 +27,7 @@ This is a list of TYPO3 Extensions which should be on Crowdin - based on the goa
 | lochmueller/staticfilecache         	|            	|              	| 87120           	|
 | teaminmedias-pluswerk/ke_search     	|            	|              	| 75403           	|
 | helhum/typoscript-rendering         	|            	|              	| 73060           	|
-| clickstorm/cs_seo                   	|            	|              	| 66868           	|
+| clickstorm/cs_seo                   	| x           	|              	| 66868           	|
 | aoepeople/crawler                   	| starting     	|              	| 63932           	|
 | reelworx/rx-shariff                 	| starting     	|              	| 60274           	|
 | lochmueller/sourceopt               	|            	|              	| 58944           	|
