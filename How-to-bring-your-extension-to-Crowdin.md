@@ -46,7 +46,7 @@ Now click on the edit button next to the branch name to setup your branch config
 
 ![](https://user-images.githubusercontent.com/1905663/65652550-73e60b80-e012-11e9-94cd-4b7276943328.png)
 
-This will open a new modal and will ask for the _Configuration file name_. We propose the file name `.crowdin.yml`  
+This will open a new modal and will ask for the _Configuration file name_. We propose the file name `.crowdin.yaml`  
 
 ![](https://user-images.githubusercontent.com/1905663/65652574-819b9100-e012-11e9-8972-b3bda226dec7.png)
 
