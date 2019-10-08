@@ -7,6 +7,7 @@ This document outlines what happened until now
 * Added more extensions to Crowdin, e.g. codehighlight, extension_builder
 * Added `.crowdin.yaml` file to TYPO3 Core
 * Improve xlf of core: Add original + resname attributes
+* Contact with server team
 
 ## Pending
 
