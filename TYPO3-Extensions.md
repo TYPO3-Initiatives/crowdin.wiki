@@ -2,8 +2,8 @@ This is a list of TYPO3 Extensions which should be on Crowdin - based on the goa
 
 ## Statistics:
 
-* On Crowdin already: **4**
-* To be done: **25**
+* On Crowdin already: **5**
+* To be done: **24**
 
 | Extension Name                      	| On Crowdin 	| Not relevant 	| Packagist Count 	|
 |-------------------------------------	|------------	|--------------	|-----------------	|
@@ -20,7 +20,7 @@ This is a list of TYPO3 Extensions which should be on Crowdin - based on the goa
 | friendsoftypo3/tt-address           	| x          	|              	| 119082          	|
 | typo3/cms-styleguide                	|            	| x            	| 108257          	|
 | mask/mask                           	|            	|              	| 101931          	|
-| friendsoftypo3/extension-builder    	|            	|              	| 101927          	|
+| friendsoftypo3/extension-builder    	| x           	|              	| 101927          	|
 | yoast-seo-for-typo3/yoast_seo       	| x     	|              	| 95055           	|
 | dmitryd/typo3-dd-googlesitemap      	|            	| x            	| 92257           	|
 | ichhabrecht/content-defender        	|            	|              	| 87830           	|
