@@ -42,6 +42,7 @@ Code which is generated automatically should follow the best practices as well.
 
 The following extensions are already using Crowdin and are happy to get your contribution:
 
+- [beuser_fastswitch](https://crowdin.com/project/typo3-extension-beuserfastswitch)
 - [blog](https://crowdin.com/project/typo3-extension-blog)
 - [codehighlight](https://crowdin.com/project/typo3-extension-codehighlight)
 - [extension_builder](https://crowdin.com/project/typo3-extension-extensionbuilder)
@@ -51,7 +52,6 @@ The following extensions are already using Crowdin and are happy to get your con
 
 The following extensions are on Crowdin available but are missing the ingration by the maintainers:
 
-- [beuser_fastswitch](https://crowdin.com/project/typo3-extension-beuserfastswitch)
 - [bootstrap_package](https://crowdin.com/project/typo3-extension-bootstrappackage)
 - [crawler](https://crowdin.com/project/typo3-extension-crawler)
 - [cs_seo](https://crowdin.com/project/typo3-extension-csseo)
