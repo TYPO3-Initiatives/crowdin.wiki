@@ -5,7 +5,7 @@
   * [More extensions on Crowdin](#more-extensions-on-crowdin)
   * [Next steps](#next-steps)
 
-## October 2019
+## September/October 2019
 
 ### Changes to the Core
 
@@ -29,14 +29,14 @@ File mask: *.xlf
 
 ### Improved Docs
 
-The latest changes in the xlf files have also been reflected in the [official docs](https://docs.typo3.org/m/typo3/reference-coreapi/master/en-us/ApiOverview/Internationalization/XliffFormat.html)
+The latest changes in the xlf files have also been reflected in the [official docs](https://docs.typo3.org/m/typo3/reference-coreapi/master/en-us/ApiOverview/Internationalization/XliffFormat.html).
 
 ### Optimize Code Generators
 
-Code which is generated automatically should follow the best practices as well. The generated xlf files will follow the best practices as well.
+Code which is generated automatically should follow the best practices as well. 
 
 - Changes to [extension_builder](https://github.com/FriendsOfTYPO3/extension_builder/) have been already merged. 
-- Changes to [mask_export](https://github.com/IchHabRecht/mask_export/) are currently peinding
+- Changes to [mask_export](https://github.com/IchHabRecht/mask_export/) are currently pending.
 
 ### More extensions on Crowdin
 
@@ -63,6 +63,6 @@ The following extensions are on Crowdin available but are missing the ingration 
 
 ### Next steps
 
-There are still some issues on current translation server regarding export. Therefore the translations of the Core are not yet fully imported. Oncet this is solved, the core can be also be translated on Crowdin.
+There are still some issues on current translation server regarding export. Therefore the translations of the Core are not yet fully imported. Once this is solved, the core can be also be translated on Crowdin.
 
 After that it is planned to work on the API again to export the translation and make those new translations available for TYPO3 installations.
