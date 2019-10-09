@@ -1,4 +1,9 @@
-This document outlines what happened until now.
+- [October 2019](#october-2019)
+  * [Changes to the Core](#changes-to-the-core)
+  * [Improved Docs](#improved-docs)
+  * [Optimize Code Generators](#optimize-code-generators)
+  * [More extensions on Crowdin](#more-extensions-on-crowdin)
+  * [Next steps](#next-steps)
 
 ## October 2019
 
@@ -44,7 +49,7 @@ The following extensions are already using Crowdin and are happy to get your con
 - [tt_address](https://crowdin.com/project/typo3-extension-ttaddress)
 - [yoast_seo](https://crowdin.com/project/typo3-extension-yoastseo)
 
-## Next steps
+### Next steps
 
 There are still some issues on current translation server regarding export. Therefore the translations of the Core are not yet fully imported. Oncet this is solved, the core can be also be translated on Crowdin.
 
