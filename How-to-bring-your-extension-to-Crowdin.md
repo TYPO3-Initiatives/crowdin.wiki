@@ -1,5 +1,14 @@
 This document describes how an extension author can get his extension setup at Crowdin. In future it will be automated but for the beginning, follow this steps.
 
+  * [1) Setup](#1--setup)
+  * [2) Integration](#2--integration)
+    + [Select branches](#select-branches)
+    + [Push translations](#push-translations)
+  * [Branch configuration](#branch-configuration)
+- [Import translations from pootle](#import-translations-from-pootle)
+
+
+
 **Important to know**
 
 - Your extension must be on GitHub, BitBucket or GitLab
