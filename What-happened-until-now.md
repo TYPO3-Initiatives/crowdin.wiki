@@ -11,7 +11,16 @@ Furthermore the `xlf` files have been improved to better support translators at 
 - Replace the dummy string `messages` with the path to the file
 - Add the attribute `resname` which is shown in Crowdin
 
-![](https://user-images.githubusercontent.com/1905663/66448941-984ed880-ea53-11e9-9e6f-1f7c4d56c809.pn)
+![](https://user-images.githubusercontent.com/1905663/66448941-984ed880-ea53-11e9-9e6f-1f7c4d56c809.png)
+
+To adopt the latter changes, the following PhpStorm search & replace can be used:
+
+```
+Search: (?<!resname=.*)(?!.*resname=)id="([^"]+)"
+Replace: id="$1" resname="$1"
+Use Regex
+File mask: *.xlf
+```
 
 ### Improved Docs
 
