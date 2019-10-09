@@ -49,6 +49,18 @@ The following extensions are already using Crowdin and are happy to get your con
 - [tt_address](https://crowdin.com/project/typo3-extension-ttaddress)
 - [yoast_seo](https://crowdin.com/project/typo3-extension-yoastseo)
 
+The following extensions are on Crowdin available but are missing the ingration by the maintainers:
+
+- [beuser_fastswitch](https://crowdin.com/project/typo3-extension-beuserfastswitch)
+- [bootstrap_package](https://crowdin.com/project/typo3-extension-bootstrappackage)
+- [crawler](https://crowdin.com/project/typo3-extension-crawler)
+- [cs_seo](https://crowdin.com/project/typo3-extension-csseo)
+- [gridelements](https://crowdin.com/project/typo3-extension-gridelements)
+- [rx_shariff](https://crowdin.com/project/typo3-extension-rxshariff)
+- [solr](https://crowdin.com/project/typo3-extension-solr)
+
+*If you want to bring your extension to Crowdin*: Follow this [guide](https://github.com/TYPO3-Initiatives/crowdin/wiki/How-to-bring-your-extension-to-Crowdin).
+
 ### Next steps
 
 There are still some issues on current translation server regarding export. Therefore the translations of the Core are not yet fully imported. Oncet this is solved, the core can be also be translated on Crowdin.
