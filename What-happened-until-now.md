@@ -59,7 +59,7 @@ The following extensions are on Crowdin available but are missing the ingration 
 - [rx_shariff](https://crowdin.com/project/typo3-extension-rxshariff)
 - [solr](https://crowdin.com/project/typo3-extension-solr)
 
-*If you want to bring your extension to Crowdin*: Follow this [guide](https://github.com/TYPO3-Initiatives/crowdin/wiki/How-to-bring-your-extension-to-Crowdin).
+**If you want to bring your extension to Crowdin**: Follow this [guide](https://github.com/TYPO3-Initiatives/crowdin/wiki/How-to-bring-your-extension-to-Crowdin).
 
 ### Next steps
 
